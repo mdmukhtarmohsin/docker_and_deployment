@@ -1,0 +1,19 @@
+[project]
+name = "restaurant-menu-system"
+version = "3.0.0"
+dependencies = [
+    "fastapi>=0.104.0",
+    "celery[redis]>=5.3.0",
+    "sqlalchemy>=2.0.0",
+    "asyncpg>=0.29.0",
+    "redis>=5.0.0",
+    # ... other dependencies
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+]
